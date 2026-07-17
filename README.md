@@ -30,9 +30,3 @@ The FMU can be imported into FMI-compatible simulation environments, including:
 - MATLAB/Simulink.
 - Python-based simulation frameworks.
 - Other Modelica or FMI-compliant tools.
-## Usage
-
-### Modelica simulation
-
-Open the file:
-
